@@ -1,0 +1,7 @@
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+
+# Raw data excluded from public repo — see README for data source/access
+data/*.csv
